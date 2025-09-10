@@ -1,0 +1,124 @@
+/* ==================================================================
+   NOVO ESTILO - DEVBOOK PROFISSIONAL
+   ================================================================== */
+
+/* --- Configurações Globais e Fundo --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Tipografia moderna e limpa, usando fontes já existentes no sistema do usuário */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    /* Um fundo suave, ligeiramente acinzentado, para dar contraste ao formulário branco */
+    background-color: #f4f7f6;
+}
+
+/* --- Container Principal --- */
+.container-login {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* --- Card do Formulário --- */
+.container-login > div {
+    width: 420px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 40px 55px;
+    /* Sombra sutil para "elevar" o card da página, criando profundidade */
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Formulário e Título --- */
+.devbook-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.devbook-form > span {
+    font-size: 28px;
+    font-weight: 600;
+    /* Cor de texto escura e neutra para melhor legibilidade */
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* --- Estilo dos Inputs --- */
+.devbook-form > div {
+    /* Removemos o estilo do container do input para aplicar diretamente no input */
+    width: 100%;
+    margin-bottom: 20px;
+    position: relative;
+    background-color: transparent;
+    border: none;
+}
+
+input {
+    font-size: 16px;
+    color: #333;
+    width: 100%;
+    height: 50px;
+    background: #fff;
+    border: 1px solid #d1d5db; /* Borda sutil */
+    border-radius: 8px;
+    padding: 0 20px;
+    outline: none;
+    /* Transição suave para o efeito de foco */
+    transition: all 0.2s ease-in-out;
+}
+
+input::placeholder {
+    color: #9ca3af;
+}
+
+/* Efeito de foco moderno: muda a cor da borda e adiciona uma "aura" */
+input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+/* --- Link de Cadastro --- */
+a {
+    font-size: 14px;
+    color: #3b82f6; /* Azul moderno e acessível */
+    text-align: center;
+    text-decoration: none;
+    margin-bottom: 25px;
+    transition: color 0.2s;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #2563eb;
+}
+
+/* --- Botão Principal --- */
+.btn-devbook {
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    width: 100%;
+    height: 50px;
+    padding: 0 20px;
+    background-color: #1f2937; /* Cor escura e sofisticada (grafite) */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    /* Transição suave para o efeito de hover */
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-devbook:hover {
+    background-color: #374151;
+    /* Efeito sutil de "levantar" o botão ao passar o mouse */
+    transform: translateY(-2px);
+}
